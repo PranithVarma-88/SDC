@@ -1,0 +1,13 @@
+{
+  "name": "sdc-blood-donation-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm --prefix blood-donation-frontend start\" \"npm --prefix blood-donation-backend run dev\"",
+    "install:all": "npm --prefix blood-donation-backend install && npm --prefix blood-donation-frontend install",
+    "postinstall": "npm run install:all"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
